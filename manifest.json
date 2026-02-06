@@ -1,0 +1,10 @@
+{
+    "manifest_version": 3,
+    "name": "MacBid Max Bid Calculator",
+    "version": "1.0.0",
+    "description": "Compute max bid (fees + tax) from retail cap, or compute implied percent from a bid.",
+    "action": {
+        "default_title": "MacBid Calculator",
+        "default_popup": "popup.html"
+    }
+}

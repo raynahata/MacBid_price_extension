@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="utf-8" />
+    <title>MacBid Calculator</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+    <h1>MacBid</h1>
+
+    <div class="row">
+        <label>Retail ($)</label>
+        <input id="retail" type="number" min="0" step="0.01" value="150" />
+    </div>
+
+    <div class="row">
+        <label>Fixed fee ($)</label>
+        <input id="feeFixed" type="number" min="0" step="0.01" value="3" />
+    </div>
+
+    <div class="row">
+        <label>Buyer premium (fraction)</label>
+        <input id="feePct" type="number" min="0" step="0.01" value="0.15" />
+    </div>
+
+    <div class="row">
+        <label>Sales tax (fraction)</label>
+        <input id="taxRate" type="number" min="0" step="0.01" value="0.06" />
+    </div>
+
+    <hr />
+
+    <div class="row">
+        <label>Cap percent (%)</label>
+        <div class="inline">
+            <input id="capSlider" type="range" min="0" max="100" step="1" value="30" />
+            <input id="capPct" type="number" min="0" max="100" step="1" value="30" />
+        </div>
+    </div>
+
+    <div class="row">
+        <label>Bid ($)</label>
+        <input id="bid" type="number" min="0" step="0.01" placeholder="Type a bid to see implied %" />
+    </div>
+
+    <div class="card">
+        <div id="headline" class="headline"></div>
+        <div id="details" class="details"></div>
+        <div id="range" class="range"></div>
+    </div>
+
+    <div class="row buttons">
+        <button id="copyMaxBid">Copy max bid</button>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
